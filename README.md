@@ -162,6 +162,8 @@ KC Tracker uses a custom `.kctbackup` format for offline backup and restore.
 
 <div align="center">
 
+## Special Thanks
+
 Made with ♥ for personal finance clarity
 
 </div>
